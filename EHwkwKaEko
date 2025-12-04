@@ -1,0 +1,25 @@
+import random
+
+def generate_random_numbers():
+    random_numbers = []
+    for _ in range(10):
+        num = random.randint(1, 100)
+        random_numbers.append(num)
+    return random_numbers
+
+def check_even_odd(numbers):
+    even_numbers = []
+    odd_numbers = []
+    for num in numbers:
+        if num % 2 == 0:
+            even_numbers.append(num)
+        else:
+            odd_numbers.append(num)
+    return even_numbers, odd_numbers
+
+random_numbers = generate_random_numbers()
+even_numbers, odd_numbers = check_even_odd(random_numbers)
+
+print("Random numbers:", random_numbers)
+print("Even numbers:", even_numbers)
+print("Odd numbers:", odd_numbers)
